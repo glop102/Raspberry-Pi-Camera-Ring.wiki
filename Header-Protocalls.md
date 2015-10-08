@@ -10,22 +10,25 @@ Client Request
  - GET / HTTP/1.1
  - GET /images HTTP/1.1
  - GET /images/001 HTTP/1.1
- - POST /images/001/delete HTTP/1.1
  - GET /images/001/zip HTTP/1.1
- - POST /capturePicture HTTP/1.1
+Client Commands
+ - GET /images/001/delete HTTP/1.1
+ - GET /capturePicture HTTP/1.1
 
 Server Response
  - HTTP/1.1 200 OK
  - HTTP/1.1 404 Not Found
+ - HTTP/1.1 301 Moved Permanently
+ -- Location: http://www.example.org/
 
 ### Website Documents
 
  - / - main homepage where all the controls are. This will house the preview video stream, the list of connected PIs, the control for each PI, links to other pages, ETC
- - /images - This is a link of all the image SETS are. A new set is created everytime the person tells the system to capture pictures
+ - /images - This is a link of all the image SETS are. A new set is created every time the person tells the system to capture pictures
  - /images/001 - display a grid of all the images in image set 001. The number just has to match the name of the folder that the images are saved in
- - /images/001/delete - a POST method will make the server delete the photo set 001. This removes the folder and all the images inside
+ - /images/001/delete - loading this will make the server delete the photo set 001. This removes the folder and all the images inside
  - /images/001/zip - gives a zip file back that contains all the files inside the image set
- - /capturePicture - a POST method will make the system force all the PIs to stop the video stream, take a picture, restart the video stream.
+ - /capturePicture - a load of this will make the system force all the PIs to stop the video stream, take a picture, restart the video stream.
 
 ## RASPI
 
