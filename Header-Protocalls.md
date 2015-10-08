@@ -11,6 +11,7 @@ Client Request
  - GET /images HTTP/1.1
  - GET /images/001 HTTP/1.1
  - GET /images/001/zip HTTP/1.1
+
 Client Commands
  - GET /images/001/delete HTTP/1.1
  - GET /capturePicture HTTP/1.1
