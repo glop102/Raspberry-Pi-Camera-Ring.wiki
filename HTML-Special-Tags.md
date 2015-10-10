@@ -8,6 +8,22 @@ The web server portion of the admin program does more than just server files, it
 
 ### <?raspi listImages/XXXXX?>
 
+### <?raspi currentSetNum?>
+
+only valid for /images/XXXXX
+
+### <?raspi currentSetImages?>
+
+only valid for /images/XXXXX
+
+### <?raspi currentSetDownload?>
+
+only valid for /images/XXXXX
+
+### <?raspi currentSetDelete?>
+
+only valid for /images/XXXXX
+
 ## PIs
 
 ### <?raspi listIPs?>
