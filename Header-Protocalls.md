@@ -22,7 +22,7 @@ Server Response
  - HTTP/1.1 301 Moved Permanently
  -- Location: http://www.example.org/
 
-### Website Documents
+### Special URLs
 
  - / - main homepage where all the controls are. This will house the preview video stream, the list of connected PIs, the control for each PI, links to other pages, ETC
  - /images - This is a link of all the image SETS are. A new set is created every time the person tells the system to capture pictures
