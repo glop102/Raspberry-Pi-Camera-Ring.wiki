@@ -12,6 +12,8 @@ There is a special case when dealing with this logic chain, when a file is not f
 
 ### www directory
 
+This is the directory that files are read to be sent to the user. This directory must be within the working directory that the server is running from. Any file just about can be put here, within any folder, and the server will serve them like a normal web server. There is limited functionality, such as no POST so no forms and such. There are some reserved file names that are hard-codded into the program.
+
  - reads files from here IF and ONLY IF there is no hard-coded path
  - each file is to be read and then modified in-stream
  - there are specific symbols that will get replaced like how PHP does it - see the wiki page for a list
@@ -27,9 +29,20 @@ There is a special case when dealing with this logic chain, when a file is not f
 
 ## Raspberry Pi Connection
 
-This is a mainly internal set of information that you probably don't really need to worry about as a user. This handles all connection types the PIs have with the admin, sending and receiving.
+This is a mainly internal set of information that you probably don't really need to worry about as a user. This handles all connection types the PIs have with the admin, sending and receiving. This also defines the global list of known PI connections. This list is maintained by this module but used in the web server side.
 
- - first connection to the network the PIs report to the admin that they are online
- - until they connect the first time, the PIs simply keep trying to reach the admin
- - there is a global list of IP addresses of PIs that have reported in as connected
- - the global list is used to send commands to all of them and give info to the website and stuff
+### Recieving
+
+This is the normal flow that the control system deals with. Typically in terms of the images being sent back. The following are the ways that a receiving connection can go.
+
+ - Image being sent back
+ - reporting in (initial connection to join network)
+
+### Sending
+
+The web server section, for given urls, will use functions from here that send to the PIs. The following are ways that sending connections are used.
+
+ - Command to take a picture
+ - turning on/off noise projections
+ - reboot command
+ - Video Reset
