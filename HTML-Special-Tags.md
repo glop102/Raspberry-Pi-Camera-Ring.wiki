@@ -8,7 +8,7 @@ The web server portion of the admin program does more than just server files, it
 
 ### <?raspi listImages/XXXXX?>
 
-NOTE: The number is XXXXX for the image set you want to look at. It must ALWAYS be 5 digits long and it 
+NOTE: The number is XXXXX for the image set you want to look at. It must ALWAYS be 5 digits long and it must be padded with zeros on the front
 
 ### <?raspi currentSetNum?>
 
