@@ -9,7 +9,7 @@
 
 ## Commands
 
- - /images/XXXXX/zip
+ - /images/XXXXX/download
  - /images/XXXXX/delete
  - /capturePicture
  - /pi/reboot
