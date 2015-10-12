@@ -10,6 +10,12 @@ The web server portion of the admin program does more than just server files, it
 
 NOTE: The number is XXXXX for the image set you want to look at. It must ALWAYS be 5 digits long and it must be padded with zeros on the front
 
+### <?raspi imageSetDeleteURL/XXXXX?>
+
+This does not seem particularly useful but it is exposed to be used if you come up with a use. This is used internally to overload the currentSet tags. This simply means that with very little effort i am simply exposing it to you while using it elsewhere.
+
+### <?raspi imageSetDownloadURL/XXXXX?>
+
 ### <?raspi currentSetNum?>
 
 only valid for /images/XXXXX
