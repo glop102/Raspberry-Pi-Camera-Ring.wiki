@@ -5,6 +5,7 @@
  - 404.html
  - /images --> /images.html
  - /images/XXXXX --> /imageSets.html
+ - /images/XXXXX/imageName
 
 ## Commands
 
