@@ -20,9 +20,17 @@ only valid for /images/XXXXX
 
 ### <?raspi currentSetDownload?>
 
+only valid for /images/XXXXX - this gives you a button
+
+### <?raspi currentSetDownloadURL?>
+
 only valid for /images/XXXXX
 
 ### <?raspi currentSetDelete?>
+
+only valid for /images/XXXXX - this gives you a button
+
+### <?raspi currentSetDeleteURL?>
 
 only valid for /images/XXXXX
 
