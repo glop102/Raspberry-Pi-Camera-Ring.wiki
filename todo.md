@@ -3,7 +3,7 @@
 make it presentable
 
 add elements that are throughout the site
- - nevigation menu
+ - nevigation menu - make it load from central file
  - header/banner with common theme
 
 add video stream preview page
