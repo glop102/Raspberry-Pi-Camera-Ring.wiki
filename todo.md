@@ -16,6 +16,9 @@ Make the front page mainly the page to visit to use the system
 
 ### admin
 
+constantly sending UDP message of where we are
+ - so cameras can find us
+
 archive make and download
 
 send PI commands
@@ -25,6 +28,8 @@ send PI commands
 ### camera
 
 -------- unknown below
+
+listen to UDP for broadcast of admin to know where to respond to
 
 change to progmatic way to take pictures
  - probably use the source for raspistill
