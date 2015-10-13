@@ -1,3 +1,19 @@
+### website
+
+make it presentable
+
+add elements that are throughout the site
+ - nevigation menu
+ - header/banner with common theme
+
+add video stream preview page
+
+add buttons and commands on a page on a per pi basis somehow
+ - perhaps list the IP addresses, then common buttons that call javascript
+ - this means that the click to select an IP needs javascript
+
+Make the front page mainly the page to visit to use the system
+
 ### admin
 
 archive make and download
