@@ -2,6 +2,7 @@ How to make this software run! This setup guide is possibly out of date as this 
 
 ### Pre-Reqs
 
+First lets enable the tools to let the camera be used.
 ```
 raspi-config
 ```
