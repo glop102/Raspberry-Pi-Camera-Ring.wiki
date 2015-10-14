@@ -1,3 +1,3 @@
 Welcome to the Raspberry-Pi-Camera-Ring wiki!
 
-Right now it is a bit sparse and pages might not look like they are consistent with their coverage, but at the moment since this is still not in a functional state, the pages are being used for planning. Feel free to look over how the project is being planned out and open an issue if you have suggestions or questions.
+This wiki is currently a fast changing place as the system evolves. The system is now technically in a working state but has a number of rough edges that get on my nerves still. Feel free to download it and try it out, I would love to hear how people are using it and what features are wanted. Also, take the setup guide with a grain of salt, it can quickly become outdated on some specifics as this is rapidly changing, though the general procedure is likely to be the same.
