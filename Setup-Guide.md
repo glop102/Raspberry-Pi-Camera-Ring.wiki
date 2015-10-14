@@ -63,7 +63,10 @@ It is great that the software works, but it is better if you only have to plug i
 sudo nano /etc/rc.local
 
 #add this line to the bottom (before the exit 0;)
-sudo /absolute/path/to/folder/main.out &
+cd /absolute/path/to/folder/
 #example - if you cloned into the home folder
-sudo /home/pi/Raspberry-Pi-Camera-Ring/Admin/main.out &
+/home/pi/Raspberry-Pi-Camera-Ring/Admin/
+
+#now lets run the program
+sudo ./main.out &
 ```
