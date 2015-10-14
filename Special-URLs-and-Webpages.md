@@ -6,7 +6,7 @@ URL | File | Description
 ---|--- | ---
  | 404.html | This is loaded when the page requested is not found
 /images | images.html | This is intended to be the gallery of the image sets available
-/images/XXXXX | imageSets.html | This is where you are supposed to have the specific image set XXXXX viewed, downloaded, delete and other related tasks. This page is also very special in that there are other valid special symbols that get parsed.
+/images/XXXXX | imageSets.html | This is where you are supposed to have the specific image set XXXXX viewed, downloaded, delete and other related tasks. This page is also very special in that there are other valid [special symbols](https://github.com/glop102/Raspberry-Pi-Camera-Ring/wiki/HTML-Special-Tags) that get parsed.
 /images/XXXXX/imageName | | This is how you can view the raw image. This can also be used to embed the image into other parts of the website
 
 ## Commands
