@@ -24,6 +24,7 @@ archive make and download
 send PI commands
  - reboot
  - restart video feed
+ - shutdown (for the end of the day)
 
 periodically re-poll to make sure all PIs are reachable and nothing weird has happened
 
