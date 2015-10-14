@@ -20,16 +20,17 @@ Tag | Description
 
 ## PIs
 
-### <?raspi listIPs?>
-
-### <?raspi listPIs?>
+Tag | Description
+---- | ---
+<?raspi listIPs?> | This gives just a list of IP addresses of connected PIs
+<?raspi listPIs?> | gives a list of IP addresses and the job assoiated with them (eg CAMERA)
 
 ## other
 
-### <?raspi testFlag?>
+<?raspi testFlag?>
 
-### <?raspi debugFlag?>
+<?raspi debugFlag?>
 
-### <?raspi debug?>
+<?raspi debug?>
 
 ### <?raspi copyright?> <?raspi liscence?> <?raspi sources?>
