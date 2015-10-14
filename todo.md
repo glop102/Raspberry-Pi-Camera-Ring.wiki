@@ -16,20 +16,18 @@ Make the front page mainly the page to visit to use the system
 
 ### admin
 
-constantly sending UDP message of where we are
- - so cameras can find us
+change UDP to iterate through interfaces so not always bound to eth0
 
 archive make and download
 
 send PI commands
  - reboot
  - restart video feed
+ - update
 
 ### camera
 
 -------- unknown below
-
-listen to UDP for broadcast of admin to know where to respond to
 
 change to progmatic way to take pictures
  - probably use the source for raspistill
