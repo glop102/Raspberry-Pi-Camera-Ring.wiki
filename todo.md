@@ -17,6 +17,7 @@ Make the front page mainly the page to visit to use the system
 ### admin
 
 change UDP to iterate through interfaces so not always bound to eth0
+http://atastypixel.com/blog/the-making-of-talkie-multi-interface-broadcasting-and-multicast/
 
 archive make and download
 
