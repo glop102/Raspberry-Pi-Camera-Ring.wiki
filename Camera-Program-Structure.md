@@ -14,6 +14,9 @@ After recieving the command to take the picture, the video stream is stopped so 
 
 ## Commands Available
 
-IMAGE TAKE
-UPDATE
-REBOOT
+Command | Description
+ ---- | ----
+IMAGE TAKE | Take an image and then send it back to the admin
+UPDATE | Try to pull the update from the internet, compile, reboot
+REBOOT | Reboot the PI
+```
