@@ -24,9 +24,14 @@ archive make and download
 send PI commands
  - reboot
  - restart video feed
- - update
+
+periodically re-poll to make sure all PIs are reachable and nothing weird has happened
 
 ### camera
+
+have respond to periodic update polls from the admin
+ - so we know it is still connected
+ - if not respond, then remove from list of available
 
 -------- unknown below
 
