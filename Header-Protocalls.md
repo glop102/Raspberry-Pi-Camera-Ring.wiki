@@ -45,6 +45,7 @@ Afterwards on the next line it will send the command that the connection is bein
  - IMAGE TAKE
  - VIDEO RESTART
  - REBOOT
+ - REPORTING
  - GROUP SET CAMERA
  - PROJECTOR ON
  - PROJECTOR OFF
