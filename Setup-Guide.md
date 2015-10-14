@@ -61,8 +61,13 @@ It is great that the software works, but it is better if you only have to plug i
 ```bash
 #this file tells the computer what software to run on startup
 sudo nano /etc/rc.local
+```
+```
+#add these lines to the bottom (before the exit 0;)
+#these lines change to run in the proper folder
+#this allows the admin to find the www folder with the webpage in it
+#it also allows the auto-update to work for the camera
 
-#add this line to the bottom (before the exit 0;)
 cd /absolute/path/to/folder/
 #example - if you cloned into the home folder
 /home/pi/Raspberry-Pi-Camera-Ring/Admin/
