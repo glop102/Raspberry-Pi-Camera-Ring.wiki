@@ -5,7 +5,7 @@ The web server portion of the admin program does more than just server files, it
 ## Images
 
 Tag | Description
--|-
+---- | ----
 <?raspi listImageSets?> | Gives a list of all the image sets available
 <?raspi listImages/XXXXX?> | gives a list of all the images in the image set XXXXX
 <?raspi imageSetDeleteURL/XXXXX?> | This does not seem particularly useful but it is exposed to be used if you come up with a use. This is used internally to overload the currentSet tags. This simply means that with very little effort i am simply exposing it to you while using it elsewhere.
