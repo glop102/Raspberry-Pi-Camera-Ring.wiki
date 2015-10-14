@@ -46,3 +46,7 @@ The web server section, for given urls, will use functions from here that send t
  - turning on/off noise projections
  - reboot command
  - Video Reset
+
+### Connecting
+
+Each raspberry Pi contacts the Admin server to tell it that it exists. This lets the user see a list of connected devices to do such things as view video streams. This connection is done by waiting for the Admin to send out a broadcast UDP packet and then replies to the sending address. This way the admin can be anywhere on the network and it still work properly, allowing greater flexibility in setup.
