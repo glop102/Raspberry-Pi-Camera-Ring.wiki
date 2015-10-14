@@ -4,41 +4,19 @@ The web server portion of the admin program does more than just server files, it
 
 ## Images
 
-### <?raspi listImageSets?>
-
-### <?raspi listImages/XXXXX?>
-
-NOTE: The number is XXXXX for the image set you want to look at. It must ALWAYS be 5 digits long and it must be padded with zeros on the front
-
-### <?raspi imageSetDeleteURL/XXXXX?>
-
-This does not seem particularly useful but it is exposed to be used if you come up with a use. This is used internally to overload the currentSet tags. This simply means that with very little effort i am simply exposing it to you while using it elsewhere.
-
-### <?raspi imageSetDownloadURL/XXXXX?>
-
-### <?raspi currentSetNum?>
-
-only valid for /images/XXXXX
-
-### <?raspi currentSetImages?>
-
-only valid for /images/XXXXX
-
-### <?raspi currentSetDownload?>
-
-only valid for /images/XXXXX - this gives you a button
-
-### <?raspi currentSetDownloadURL?>
-
-only valid for /images/XXXXX
-
-### <?raspi currentSetDelete?>
-
-only valid for /images/XXXXX - this gives you a button
-
-### <?raspi currentSetDeleteURL?>
-
-only valid for /images/XXXXX
+Tag | Description
+-|-
+<?raspi listImageSets?> | Gives a list of all the image sets available
+<?raspi listImages/XXXXX?> | gives a list of all the images in the image set XXXXX
+<?raspi imageSetDeleteURL/XXXXX?> | This does not seem particularly useful but it is exposed to be used if you come up with a use. This is used internally to overload the currentSet tags. This simply means that with very little effort i am simply exposing it to you while using it elsewhere.
+<?raspi imageSetDownloadURL/XXXXX?> | same as above
+ | 
+<?raspi currentSetNum?> | this is a special tag, only valid in the webpage imageSets.html
+<?raspi currentSetImages?> | same as above
+<?raspi currentSetDownload?> | same as above - this gives you a button
+<?raspi currentSetDownloadURL?> | same as above - this is just the url - raw text
+<?raspi currentSetDelete?> | same as above - this gives you a button
+<?raspi currentSetDeleteURL?> | same as above - this is just the url - raw text
 
 ## PIs
 
