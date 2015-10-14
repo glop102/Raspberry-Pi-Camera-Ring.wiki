@@ -2,15 +2,23 @@
 
 ## Pages
 
- - 404.html
- - /images --> /images.html
- - /images/XXXXX --> /imageSets.html
+URL | File | Description
+---|--- | ---
+ | 404.html | This is loaded when the page requested is not found
+/images | images.html | This is intended to be the gallery of the image sets available
+/images/XXXXX | imageSets.html | This is where you are supposed to have the specific image set XXXXX viewed, downloaded, delete and other related tasks. This page is also very special in that there are other valid special symbols that get parsed.
+/images/XXXXX/imageName | | This is how you can view the raw image. This can also be used to embed the image into other parts of the website
+
  - /images/XXXXX/imageName
 
 ## Commands
 
- - /images/XXXXX/download
- - /images/XXXXX/delete
- - /capturePicture
  - /pi/reboot
  - /pi/restartVideo
+
+Command|Description
+------|---------
+/images/XXXXX/download | This makes an archive containing all the images in the set and sends it to you
+/images/XXXXX/delete | This deletes the set XXXXX from the admin server
+/capturePicture | This sends the command to the PIs to take a picture
+/update | Sends the command to all PIs to update their software from the internet
