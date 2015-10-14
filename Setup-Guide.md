@@ -1,5 +1,44 @@
-How to make this software run
+How to make this software run! This setup guide is possibly out of date as this software if still in development and the requirements may change as this project matures.
 
-g++-4.8
- - easy way - modify makefile - breaks auto-updates
- - hard way - replace binary in /usr/bin with symlink to g++-4.8
+This guide is structured such that it assumes that you are within the directory of the part you want to use. This means that if you want the PI to be the Admin station, you move into the Admin directory before continuing.
+
+### Compiling
+
+Assuming you are using Raspbian, this part takes a little bit of work since Raspbian uses an older version of g++. We first install the newer version of the compiler.
+```
+sudo apt-get install g++-4.8
+```
+Now that the new compiler is installed, you have a choice. 
+
+The easy way - this breaks the auto-update
+```bash
+nano Makefile
+
+CC=g++
+#change to read
+CC=g++-4.8
+```
+
+The right way - make the whole system use g++-4.8
+```bash
+cd /usr/bin
+sudo rm g++  #remove the olde version
+sudo ln -s /usr/bin/g++-4.8 /usr/bin/g++ #bring in the new version
+```
+
+Now that we have the compiler properly set to go
+```bash
+make
+```
+
+### Autostart
+
+It is great that the software works, but it is better if you only have to plug in the PI to make it work. This section makes the software start when the PI is powered on.
+
+```bash
+#this file tells the computer what software to run on startup
+sudo nano /etc/rc.local
+
+#add this line to the bottom (before the exit 0;)
+sudo /absolute/path/to/folder/main.out &
+```
