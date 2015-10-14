@@ -1,6 +1,15 @@
 How to make this software run! This setup guide is possibly out of date as this software if still in development and the requirements may change as this project matures.
 
-This guide is structured such that it assumes that you are within the directory of the part you want to use. This means that if you want the PI to be the Admin station, you move into the Admin directory before continuing.
+### Pre-Reqs
+
+```
+raspi-config
+```
+```
+advanced -> enable camera #or something
+```
+
+This rest of this guide is structured such that it assumes that you are within the directory of the part you want to use. This means that if you want the PI to be the Admin station, you move into the Admin directory before continuing.
 
 ### Compiling
 
