@@ -10,7 +10,20 @@ sudo raspi-config
 advanced -> enable camera #or something
 ```
 
+Now lets download the files
+```
+git clone https://github.com/glop102/Raspberry-Pi-Camera-Ring
+```
+
 This rest of this guide is structured such that it assumes that you are within the directory of the part you want to use. This means that if you want the PI to be the Admin station, you move into the Admin directory before continuing.
+
+```bash
+cd Raspberry-Pi-Camera-Ring
+
+#choose one of the following
+cd Admin
+cd Camera
+```
 
 ### Compiling
 
@@ -51,4 +64,6 @@ sudo nano /etc/rc.local
 
 #add this line to the bottom (before the exit 0;)
 sudo /absolute/path/to/folder/main.out &
+#example - if you cloned into the home folder
+sudo /home/pi/Raspberry-Pi-Camera-Ring/Admin/main.out &
 ```
