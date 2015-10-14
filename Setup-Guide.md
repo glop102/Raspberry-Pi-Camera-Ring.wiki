@@ -4,7 +4,7 @@ How to make this software run! This setup guide is possibly out of date as this 
 
 First lets enable the tools to let the camera be used.
 ```
-raspi-config
+sudo raspi-config
 ```
 ```
 advanced -> enable camera #or something
