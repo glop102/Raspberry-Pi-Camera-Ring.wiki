@@ -33,6 +33,11 @@ have respond to periodic update polls from the admin
  - so we know it is still connected
  - if not respond, then remove from list of available
 
+Split the file into several
+ - Camera - handles stills and video stream
+ - TCP - recieve commands and send file
+ - UDP - recieve commands only
+
 -------- unknown below
 
 change to progmatic way to take pictures
