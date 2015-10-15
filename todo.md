@@ -1,10 +1,9 @@
 ### website
 
-make it presentable
+make it presentable - namely do the things below
 
 add elements that are throughout the site
  - nevigation menu - make it load from central file
- - header/banner with common theme
 
 add video stream preview page
 
@@ -19,7 +18,7 @@ Make the front page mainly the page to visit to use the system
 change UDP to iterate through interfaces so not always bound to eth0
 http://atastypixel.com/blog/the-making-of-talkie-multi-interface-broadcasting-and-multicast/
 
-archive make and download
+have each image set dowloadable via an archive of some sort (zip or 7z ?)
 
 send PI commands
  - reboot
@@ -37,7 +36,8 @@ have respond to periodic update polls from the admin
 -------- unknown below
 
 change to progmatic way to take pictures
- - probably use the source for raspistill
+ - possibly use the source for raspistill
+ - attempt to use the uv4l package that exposes the camera as a v4l2 device - best performance
 
 how make video stream
  - run in seperate thread than listen socket
