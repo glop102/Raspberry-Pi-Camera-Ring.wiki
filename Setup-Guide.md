@@ -4,10 +4,11 @@ How to make this software run! This setup guide is possibly out of date as this 
 
 First lets enable the tools to let the camera be used.
 ```
+sudo apt-get install git g++-4.8
 sudo raspi-config
 ```
 ```
-advanced -> enable camera #or something
+advanced -> enable camera
 ```
 
 Now lets download the files
