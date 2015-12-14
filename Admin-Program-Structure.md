@@ -36,7 +36,7 @@ This is a mainly internal set of information that you probably don't really need
 This is the normal flow that the control system deals with. Typically in terms of the images being sent back. The following are the ways that a receiving connection can go.
 
  - Image being sent back
- - reporting in (initial connection to join network)
+ - reporting in
 
 ### Sending
 
@@ -46,6 +46,7 @@ The web server section, for given urls, will use functions from here that send t
  - turning on/off noise projections
  - reboot command
  - Video Reset
+ - Updating
 
 ### Connecting
 
