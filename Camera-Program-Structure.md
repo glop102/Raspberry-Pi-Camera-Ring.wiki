@@ -14,9 +14,11 @@ After recieving the command to take the picture, the video stream is stopped so 
 
 ## Commands Available
 
-Command | Description
+Command | Type | Description
  ---- | ----
-IMAGE TAKE | Take an image and then send it back to the admin
-UPDATE | Try to pull the update from the internet, compile, reboot
-REBOOT | Reboot the PI
+IMAGE TAKE | TCP | Take an image and then send it back to the admin
+UPDATE | TCP | Try to pull the update from the internet, compile, reboot
+REBOOT | TCP | Reboot the PI
+ADMIN ANNOUNCE | UDP | Report back to the admin that we are alive (heart beat)
+IMAGE CAPTURE | UDP | Take an image and add it to the queue to be send back to the admin
 ```
