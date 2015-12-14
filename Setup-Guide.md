@@ -3,16 +3,16 @@ How to make this software run! This setup guide is possibly out of date as this 
 #Automagical
 ### Pre-Reqs
 
-'''
+```
 sudo make base
-'''
+```
 this will bring up a menu system. Go down to enable the camera. Then use the right arrow key to select finish, and the script will continue
 
 ### Actual System
 
-'''
+```
 make
-'''
+```
 
 # Manual
 ### Pre-Reqs
