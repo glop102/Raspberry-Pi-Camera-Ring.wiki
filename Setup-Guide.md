@@ -1,5 +1,20 @@
 How to make this software run! This setup guide is possibly out of date as this software if still in development and the requirements may change as this project matures.
 
+#Automagical
+### Pre-Reqs
+
+'''
+sudo make base
+'''
+this will bring up a menu system. Go down to enable the camera. Then use the right arrow key to select finish, and the script will continue
+
+### Actual System
+
+'''
+make
+'''
+
+# Manual
 ### Pre-Reqs
 
 First lets enable the tools to let the camera be used.
