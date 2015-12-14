@@ -49,6 +49,5 @@ This is a 'connection-less' protocol that is good at broadcast messages. As such
 
 Message | Description
  ---- | ----
-ADMIN ANNOUNCE | The admin sends this out to poll for new clients. This lets new clients know where the admin is.
-IMAGE TAKE | Take the image and then send it back
-ADMIN RELEASE | Ask all clients to report back to make sure everyone is connected
+ADMIN ANNOUNCE | The admin sends this out to poll for new clients. This lets new clients know where the admin is. If a PI doesn't report back after 3 times, it is removed from the list of known PIs
+IMAGE CAPTURE | Take the image and then send it back
