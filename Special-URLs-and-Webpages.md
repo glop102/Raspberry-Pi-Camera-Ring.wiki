@@ -18,5 +18,7 @@ Command|Description
 ------|---------
 /images/XXXXX/download | This makes an archive containing all the images in the set and sends it to you
 /images/XXXXX/delete | This deletes the set XXXXX from the admin server - redirects the user to /images
-/capturePicture | This sends the command to the PIs to take a picture - redirects to /images/XXXXX - the set just made
+/takePicture | This sends the command to the PIs to take a picture - redirects to /images/XXXXX - the set just made
 /update | Sends the command to all PIs to update their software from the internet - redirects to / and wipe the list of available IP addresses
+/newImageSet | makes a new image set that has no pictures in it
+/capturePicture | using UDP tells the PIs to take a picture and send it back to the admin
